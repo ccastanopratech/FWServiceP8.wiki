@@ -1,3 +1,3 @@
-h2. Documentation
+# Documentation
 
-* [[P8Helper Web Service API]]
+* P8Helper Web Service API
