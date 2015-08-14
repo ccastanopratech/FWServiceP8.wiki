@@ -4,7 +4,7 @@ The core of Lucene Web Service API is primarily based on the "Atom Publishing Pr
 
 | Operaciones        | Descripción           | Tipo  |
 | ------------- |:-------------:| -----:|
-| BuscadorP8Isagen      | Servicio web de búsqueda parametrizado para la consulta de documentos almacenados en **IBM FileNet P8** desde la solución de **Microsoft SharePoint** con mensajes de respuesta en formato **OpenSearch 1.0/1.1.** | WS REST |
-| ServicioSBuscarDocs      | Servicio web diseñado bajo la arquitectura de WS-Rest (Servlets Java), en este podemos consultar los metadatos de una clase documental registrada en FileNet P8 obteniendo como resultado un objeto tipo JSON.      |   WS REST |
-| ObtenerContenido | Servicio web diseñado bajo la arquitectura de WS-Rest (Servlets Java)  para la carga de contenido a la plataforma de gestión documental **IBM FileNet P8.**      |    WS REST |
-| SubirArchivos | Servicio web diseñado bajo la arquitectura de WS-Rest (Servlets Java)  para la descarga de contenido almacenado en la plataforma de gestión documental **IBM FileNet P8.**      |    WS REST |
+| BuscadorP8Isagen      | Servicio web de búsqueda parametrizado para la consulta de documentos almacenados en **IBM FileNet P8** desde la solución de **Microsoft SharePoint** con mensajes de respuesta en formato **OpenSearch 1.0/1.1.** | WS-REST |
+| ServicioSBuscarDocs      | Servicio web diseñado bajo la arquitectura de WS-Rest (Servlets Java), en este podemos consultar los metadatos de una clase documental registrada en FileNet P8 obteniendo como resultado un objeto tipo JSON.      |   WS-REST |
+| ObtenerContenido | Servicio web diseñado bajo la arquitectura de WS-Rest (Servlets Java)  para la carga de contenido a la plataforma de gestión documental **IBM FileNet P8.**      |    WS-REST |
+| SubirArchivos | Servicio web diseñado bajo la arquitectura de WS-Rest (Servlets Java)  para la descarga de contenido almacenado en la plataforma de gestión documental **IBM FileNet P8.**      |    WS-REST |
